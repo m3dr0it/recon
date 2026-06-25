@@ -1,0 +1,466 @@
+2026/05/14 08:29:59 ========================================
+2026/05/14 08:29:59 Seeding mpay_transactions from: data/MPAY APRIL 2026
+2026/05/14 08:29:59 Found 30 file(s)
+2026/05/14 08:30:00 [OK]    1-C00021923_TransactionReport.xls             inserted: 0, exists: 92
+2026/05/14 08:30:01 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:01 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:01 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:02 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:02 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:02 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:02 [OK]    2-C00021923_TransactionReport.xls             inserted: 0, exists: 2619
+2026/05/14 08:30:03 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:04 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:04 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:04 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:04 [OK]    3-C00021923_TransactionReport.xls             inserted: 2, exists: 2000
+2026/05/14 08:30:05 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:05 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:06 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:06 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 08:30:06 [OK]    4-C00021923_TransactionReport.xls             inserted: 0, exists: 1657
+2026/05/14 08:30:06 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:06 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:06 [OK]    5-C00021923_TransactionReport.xls             inserted: 0, exists: 603
+2026/05/14 08:30:07 [OK]    6-C00021923_TransactionReport.xls             inserted: 0, exists: 89
+2026/05/14 08:30:08 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:08 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:09 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:09 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:09 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:09 [OK]    7-C00021923_TransactionReport.xls             inserted: 0, exists: 2490
+2026/05/14 08:30:10 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:11 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:11 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:11 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:12 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:12 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:12 [OK]    8-C00021923_TransactionReport.xls             inserted: 27, exists: 3003
+2026/05/14 08:30:13 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:13 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:14 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:14 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:14 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:15 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:15 [OK]    9-C00021923_TransactionReport.xls             inserted: 35, exists: 3012
+2026/05/14 08:30:15 [OK]    10-C00021923_TransactionReport.xls            inserted: 0, exists: 85
+2026/05/14 08:30:16 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:16 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:17 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:17 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:17 [OK]    11-C00021923_TransactionReport.xls            inserted: 0, exists: 1811
+2026/05/14 08:30:17 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:17 [OK]    12-C00021923_TransactionReport.xls            inserted: 0, exists: 488
+2026/05/14 08:30:18 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:18 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:19 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:19 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:19 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:19 [OK]    13-C00021923_TransactionReport.xls            inserted: 0, exists: 2426
+2026/05/14 08:30:20 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:20 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:21 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:21 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:21 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:21 [OK]    14-C00021923_TransactionReport.xls            inserted: 0, exists: 2248
+2026/05/14 08:30:22 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:23 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:23 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:23 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:23 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:24 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:24 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:24 [OK]    15-C00021923_TransactionReport.xls            inserted: 0, exists: 3164
+2026/05/14 08:30:25 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:25 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:26 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:26 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:26 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:27 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:27 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:27 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:27 [OK]    16-C00021923_TransactionReport.xls            inserted: 0, exists: 3523
+2026/05/14 08:30:28 [OK]    17-C00021923_TransactionReport.xls            inserted: 0, exists: 89
+2026/05/14 08:30:28 [OK]    18-C00021923_TransactionReport.xls            inserted: 0, exists: 93
+2026/05/14 08:30:29 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:29 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:29 [OK]    19-C00021923_TransactionReport.xls            inserted: 0, exists: 763
+2026/05/14 08:30:30 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:30 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:30 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:31 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:31 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:31 [OK]    20-C00021923_TransactionReport.xls            inserted: 190, exists: 2526
+2026/05/14 08:30:32 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:32 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:33 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:33 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:33 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:33 [OK]    21-C00021923_TransactionReport.xls            inserted: 0, exists: 2423
+2026/05/14 08:30:34 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:34 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:35 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:35 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:35 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:35 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:35 [OK]    22-C00021923_TransactionReport.xls            inserted: 0, exists: 2576
+2026/05/14 08:30:36 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:36 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:37 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:37 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:37 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:37 [OK]    23-C00021923_TransactionReport.xls            inserted: 0, exists: 2282
+2026/05/14 08:30:38 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:38 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:38 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:39 [OK]    24-C00021923_TransactionReport.xls            inserted: 111, exists: 1522
+2026/05/14 08:30:39 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:40 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:40 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:40 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:41 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:41 [OK]    25-C00021923_TransactionReport.xls            inserted: 0, exists: 2032
+2026/05/14 08:30:41 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:41 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:41 [OK]    26-C00021923_TransactionReport.xls            inserted: 0, exists: 662
+2026/05/14 08:30:42 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:42 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:43 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:43 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:43 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:43 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:43 [OK]    27-C00021923_TransactionReport.xls            inserted: 0, exists: 2588
+2026/05/14 08:30:44 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:45 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:45 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:45 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:46 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:46 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:46 [OK]    28-C00021923_TransactionReport.xls            inserted: 0, exists: 2768
+2026/05/14 08:30:47 [OK]    29-C00021923_TransactionReport.xls            inserted: 0, exists: 89
+2026/05/14 08:30:48 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:49 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:49 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:50 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:50 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:51 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:30:51 [OK]    30-C00021923_TransactionReport.xls            inserted: 38, exists: 3006
+2026/05/14 08:30:51 ========================================
+2026/05/14 08:30:51 SUMMARY  files: 30 | inserted: 403 | exists: 52729
+2026/05/14 08:30:51 ========================================
+2026/05/14 08:55:43 ========================================
+2026/05/14 08:55:43 Seeding mpay_transactions from: data/MPAY APRIL 2026
+2026/05/14 08:55:43 Found 30 file(s)
+2026/05/14 08:55:44 [OK]    1-C00021923_TransactionReport.xls             inserted: 92, exists: 0
+2026/05/14 08:55:45 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:45 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:46 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:46 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:47 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:47 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:47 [OK]    2-C00021923_TransactionReport.xls             inserted: 0, exists: 2619
+2026/05/14 08:55:48 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:48 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:48 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:49 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:49 [OK]    3-C00021923_TransactionReport.xls             inserted: 2, exists: 2000
+2026/05/14 08:55:50 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:50 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:50 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:50 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 08:55:50 [OK]    4-C00021923_TransactionReport.xls             inserted: 0, exists: 1657
+2026/05/14 08:55:51 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:51 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:51 [OK]    5-C00021923_TransactionReport.xls             inserted: 0, exists: 603
+2026/05/14 08:55:52 [OK]    6-C00021923_TransactionReport.xls             inserted: 89, exists: 0
+2026/05/14 08:55:53 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:53 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:53 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:54 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:54 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:54 [OK]    7-C00021923_TransactionReport.xls             inserted: 0, exists: 2490
+2026/05/14 08:55:55 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:55 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:56 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:56 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:57 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:57 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:57 [OK]    8-C00021923_TransactionReport.xls             inserted: 30, exists: 3000
+2026/05/14 08:55:58 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:59 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:59 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:55:59 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:00 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:00 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:00 [OK]    9-C00021923_TransactionReport.xls             inserted: 47, exists: 3000
+2026/05/14 08:56:01 [OK]    10-C00021923_TransactionReport.xls            inserted: 85, exists: 0
+2026/05/14 08:56:02 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:02 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:02 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:03 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:03 [OK]    11-C00021923_TransactionReport.xls            inserted: 0, exists: 1811
+2026/05/14 08:56:03 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:03 [OK]    12-C00021923_TransactionReport.xls            inserted: 0, exists: 488
+2026/05/14 08:56:04 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:04 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:05 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:05 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:05 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:05 [OK]    13-C00021923_TransactionReport.xls            inserted: 0, exists: 2426
+2026/05/14 08:56:06 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:06 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:07 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:07 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:07 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:07 [OK]    14-C00021923_TransactionReport.xls            inserted: 0, exists: 2248
+2026/05/14 08:56:08 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:09 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:09 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:09 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:10 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:10 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:10 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:10 [OK]    15-C00021923_TransactionReport.xls            inserted: 0, exists: 3164
+2026/05/14 08:56:11 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:12 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:12 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:13 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:13 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:13 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:14 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:14 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:14 [OK]    16-C00021923_TransactionReport.xls            inserted: 0, exists: 3523
+2026/05/14 08:56:15 [OK]    17-C00021923_TransactionReport.xls            inserted: 89, exists: 0
+2026/05/14 08:56:15 [OK]    18-C00021923_TransactionReport.xls            inserted: 93, exists: 0
+2026/05/14 08:56:16 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:16 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:16 [OK]    19-C00021923_TransactionReport.xls            inserted: 0, exists: 763
+2026/05/14 08:56:17 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:17 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:18 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:18 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:18 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:18 [OK]    20-C00021923_TransactionReport.xls            inserted: 216, exists: 2500
+2026/05/14 08:56:19 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:20 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:20 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:20 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:21 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:21 [OK]    21-C00021923_TransactionReport.xls            inserted: 0, exists: 2423
+2026/05/14 08:56:22 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:22 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:22 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:23 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:23 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:23 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:23 [OK]    22-C00021923_TransactionReport.xls            inserted: 0, exists: 2576
+2026/05/14 08:56:24 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:24 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:25 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:25 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:25 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:25 [OK]    23-C00021923_TransactionReport.xls            inserted: 0, exists: 2282
+2026/05/14 08:56:26 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:26 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:27 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:27 [OK]    24-C00021923_TransactionReport.xls            inserted: 133, exists: 1500
+2026/05/14 08:56:28 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:28 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:28 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:29 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:29 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:29 [OK]    25-C00021923_TransactionReport.xls            inserted: 0, exists: 2032
+2026/05/14 08:56:29 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:30 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:30 [OK]    26-C00021923_TransactionReport.xls            inserted: 0, exists: 662
+2026/05/14 08:56:31 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:31 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:31 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 08:56:31 insert batch error: ERROR: invalid byte sequence for encoding "UTF8": 0x00 (SQLSTATE 22021)
+2026/05/14 23:58:02 ========================================
+2026/05/14 23:58:02 Seeding mpay_transactions from: data/MPAY APRIL 2026
+2026/05/14 23:58:02 Found 30 file(s)
+2026/05/14 23:58:04 [OK]    1-C00021923_TransactionReport.xls             inserted: 92, exists: 0
+2026/05/14 23:58:05 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:06 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:06 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:06 [OK]    2-C00021923_TransactionReport.xls             inserted: 1119, exists: 1500
+2026/05/14 23:58:07 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:08 [OK]    3-C00021923_TransactionReport.xls             inserted: 1501, exists: 501
+2026/05/14 23:58:08 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:08 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:09 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:09 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:09 [OK]    4-C00021923_TransactionReport.xls             inserted: 0, exists: 1657
+2026/05/14 23:58:09 [OK]    5-C00021923_TransactionReport.xls             inserted: 602, exists: 1
+2026/05/14 23:58:10 [OK]    6-C00021923_TransactionReport.xls             inserted: 89, exists: 0
+2026/05/14 23:58:11 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:12 [OK]    7-C00021923_TransactionReport.xls             inserted: 1987, exists: 503
+2026/05/14 23:58:13 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:13 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:14 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:14 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:14 [OK]    8-C00021923_TransactionReport.xls             inserted: 1029, exists: 2001
+2026/05/14 23:58:15 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:16 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:16 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:16 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:16 [OK]    9-C00021923_TransactionReport.xls             inserted: 1044, exists: 2003
+2026/05/14 23:58:17 [OK]    10-C00021923_TransactionReport.xls            inserted: 85, exists: 0
+2026/05/14 23:58:18 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:18 [OK]    11-C00021923_TransactionReport.xls            inserted: 1309, exists: 502
+2026/05/14 23:58:18 [OK]    12-C00021923_TransactionReport.xls            inserted: 488, exists: 0
+2026/05/14 23:58:19 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:20 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:20 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:20 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:20 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:20 [OK]    13-C00021923_TransactionReport.xls            inserted: 0, exists: 2426
+2026/05/14 23:58:21 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:22 [OK]    14-C00021923_TransactionReport.xls            inserted: 1741, exists: 507
+2026/05/14 23:58:23 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:24 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:24 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:24 [OK]    15-C00021923_TransactionReport.xls            inserted: 1991, exists: 1173
+2026/05/14 23:58:26 [OK]    16-C00021923_TransactionReport.xls            inserted: 3509, exists: 14
+2026/05/14 23:58:27 [OK]    17-C00021923_TransactionReport.xls            inserted: 89, exists: 0
+2026/05/14 23:58:27 [OK]    18-C00021923_TransactionReport.xls            inserted: 93, exists: 0
+2026/05/14 23:58:28 [OK]    19-C00021923_TransactionReport.xls            inserted: 763, exists: 0
+2026/05/14 23:58:29 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:29 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:30 [OK]    20-C00021923_TransactionReport.xls            inserted: 1707, exists: 1009
+2026/05/14 23:58:31 [OK]    21-C00021923_TransactionReport.xls            inserted: 2403, exists: 20
+2026/05/14 23:58:32 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:33 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:33 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:33 [OK]    22-C00021923_TransactionReport.xls            inserted: 1072, exists: 1504
+2026/05/14 23:58:34 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:34 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:34 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:35 [OK]    23-C00021923_TransactionReport.xls            inserted: 777, exists: 1505
+2026/05/14 23:58:36 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:36 [OK]    24-C00021923_TransactionReport.xls            inserted: 1124, exists: 509
+2026/05/14 23:58:36 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:37 [OK]    25-C00021923_TransactionReport.xls            inserted: 1525, exists: 507
+2026/05/14 23:58:37 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:38 [OK]    26-C00021923_TransactionReport.xls            inserted: 162, exists: 500
+2026/05/14 23:58:39 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:39 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:40 [OK]    27-C00021923_TransactionReport.xls            inserted: 1568, exists: 1020
+2026/05/14 23:58:41 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:42 [OK]    28-C00021923_TransactionReport.xls            inserted: 2240, exists: 528
+2026/05/14 23:58:42 [OK]    29-C00021923_TransactionReport.xls            inserted: 89, exists: 0
+2026/05/14 23:58:44 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:44 insert batch error: ERROR: numeric field overflow (SQLSTATE 22003)
+2026/05/14 23:58:44 [OK]    30-C00021923_TransactionReport.xls            inserted: 2019, exists: 1025
+2026/05/14 23:58:44 ========================================
+2026/05/14 23:58:44 SUMMARY  files: 30 | inserted: 32217 | exists: 20915
+2026/05/14 23:58:44 ========================================
+2026/05/15 09:51:13 ========================================
+2026/05/15 09:51:13 Seeding mpay_transactions from: data/MPAY APRIL 2026
+2026/05/15 09:51:13 Found 30 file(s)
+2026/05/15 09:51:14 [OK]    1-C00021923_TransactionReport.xls             inserted: 92, exists: 0
+2026/05/15 09:51:16 [OK]    2-C00021923_TransactionReport.xls             inserted: 2619, exists: 0
+2026/05/15 09:51:17 [OK]    3-C00021923_TransactionReport.xls             inserted: 2001, exists: 1
+2026/05/15 09:51:18 [OK]    4-C00021923_TransactionReport.xls             inserted: 1654, exists: 3
+2026/05/15 09:51:19 [OK]    5-C00021923_TransactionReport.xls             inserted: 600, exists: 3
+2026/05/15 09:51:20 [OK]    6-C00021923_TransactionReport.xls             inserted: 89, exists: 0
+2026/05/15 09:51:21 [OK]    7-C00021923_TransactionReport.xls             inserted: 2484, exists: 6
+2026/05/15 09:51:23 [OK]    8-C00021923_TransactionReport.xls             inserted: 3018, exists: 12
+2026/05/15 09:51:26 [OK]    9-C00021923_TransactionReport.xls             inserted: 3031, exists: 16
+2026/05/15 09:51:27 [OK]    10-C00021923_TransactionReport.xls            inserted: 85, exists: 0
+2026/05/15 09:51:28 [OK]    11-C00021923_TransactionReport.xls            inserted: 1806, exists: 5
+2026/05/15 09:51:28 [OK]    12-C00021923_TransactionReport.xls            inserted: 487, exists: 1
+2026/05/15 09:51:30 [OK]    13-C00021923_TransactionReport.xls            inserted: 2411, exists: 15
+2026/05/15 09:51:31 [OK]    14-C00021923_TransactionReport.xls            inserted: 2231, exists: 17
+2026/05/15 09:51:33 [OK]    15-C00021923_TransactionReport.xls            inserted: 3139, exists: 25
+2026/05/15 09:51:36 [OK]    16-C00021923_TransactionReport.xls            inserted: 3495, exists: 28
+2026/05/15 09:51:37 [OK]    17-C00021923_TransactionReport.xls            inserted: 89, exists: 0
+2026/05/15 09:51:37 [OK]    18-C00021923_TransactionReport.xls            inserted: 93, exists: 0
+2026/05/15 09:51:38 [OK]    19-C00021923_TransactionReport.xls            inserted: 763, exists: 0
+2026/05/15 09:51:40 [OK]    20-C00021923_TransactionReport.xls            inserted: 2689, exists: 27
+2026/05/15 09:51:41 [OK]    21-C00021923_TransactionReport.xls            inserted: 2393, exists: 30
+2026/05/15 09:51:43 [OK]    22-C00021923_TransactionReport.xls            inserted: 2538, exists: 38
+2026/05/15 09:51:44 [OK]    23-C00021923_TransactionReport.xls            inserted: 2246, exists: 36
+2026/05/15 09:51:45 [OK]    24-C00021923_TransactionReport.xls            inserted: 1607, exists: 26
+2026/05/15 09:51:47 [OK]    25-C00021923_TransactionReport.xls            inserted: 2018, exists: 14
+2026/05/15 09:51:47 [OK]    26-C00021923_TransactionReport.xls            inserted: 657, exists: 5
+2026/05/15 09:51:49 [OK]    27-C00021923_TransactionReport.xls            inserted: 2537, exists: 51
+2026/05/15 09:51:51 [OK]    28-C00021923_TransactionReport.xls            inserted: 2719, exists: 49
+2026/05/15 09:51:52 [OK]    29-C00021923_TransactionReport.xls            inserted: 89, exists: 0
+2026/05/15 09:51:54 [OK]    30-C00021923_TransactionReport.xls            inserted: 2998, exists: 46
+2026/05/15 09:51:54 ========================================
+2026/05/15 09:51:54 SUMMARY  files: 30 | inserted: 52678 | exists: 454
+2026/05/15 09:51:54 ========================================
+2026/05/15 09:59:03 ========================================
+2026/05/15 09:59:03 Seeding mpay_transactions from: data/MPAY APRIL 2026
+2026/05/15 09:59:03 Found 30 file(s)
+2026/05/15 09:59:04 [OK]    1-C00021923_TransactionReport.xls             inserted: 0, exists: 92
+2026/05/15 09:59:06 [OK]    2-C00021923_TransactionReport.xls             inserted: 0, exists: 2619
+2026/05/15 09:59:08 [OK]    3-C00021923_TransactionReport.xls             inserted: 0, exists: 2002
+2026/05/15 09:59:09 [OK]    4-C00021923_TransactionReport.xls             inserted: 0, exists: 1657
+2026/05/15 09:59:10 [OK]    5-C00021923_TransactionReport.xls             inserted: 0, exists: 603
+2026/05/15 09:59:11 [OK]    6-C00021923_TransactionReport.xls             inserted: 0, exists: 89
+2026/05/15 09:59:12 [OK]    7-C00021923_TransactionReport.xls             inserted: 0, exists: 2490
+2026/05/15 09:59:14 [OK]    8-C00021923_TransactionReport.xls             inserted: 0, exists: 3030
+2026/05/15 09:59:17 [OK]    9-C00021923_TransactionReport.xls             inserted: 0, exists: 3047
+2026/05/15 09:59:17 [OK]    10-C00021923_TransactionReport.xls            inserted: 0, exists: 85
+2026/05/15 09:59:19 [OK]    11-C00021923_TransactionReport.xls            inserted: 0, exists: 1811
+2026/05/15 09:59:19 [OK]    12-C00021923_TransactionReport.xls            inserted: 0, exists: 488
+2026/05/15 09:59:21 [OK]    13-C00021923_TransactionReport.xls            inserted: 0, exists: 2426
+2026/05/15 09:59:22 [OK]    14-C00021923_TransactionReport.xls            inserted: 0, exists: 2248
+2026/05/15 09:59:25 [OK]    15-C00021923_TransactionReport.xls            inserted: 0, exists: 3164
+2026/05/15 09:59:27 [OK]    16-C00021923_TransactionReport.xls            inserted: 0, exists: 3523
+2026/05/15 09:59:28 [OK]    17-C00021923_TransactionReport.xls            inserted: 0, exists: 89
+2026/05/15 09:59:28 [OK]    18-C00021923_TransactionReport.xls            inserted: 0, exists: 93
+2026/05/15 09:59:29 [OK]    19-C00021923_TransactionReport.xls            inserted: 0, exists: 763
+2026/05/15 09:59:31 [OK]    20-C00021923_TransactionReport.xls            inserted: 0, exists: 2716
+2026/05/15 09:59:33 [OK]    21-C00021923_TransactionReport.xls            inserted: 0, exists: 2423
+2026/05/15 09:59:35 [OK]    22-C00021923_TransactionReport.xls            inserted: 0, exists: 2576
+2026/05/15 09:59:37 [OK]    23-C00021923_TransactionReport.xls            inserted: 0, exists: 2282
+2026/05/15 09:59:38 [OK]    24-C00021923_TransactionReport.xls            inserted: 0, exists: 1633
+2026/05/15 09:59:39 [OK]    25-C00021923_TransactionReport.xls            inserted: 0, exists: 2032
+2026/05/15 09:59:40 [OK]    26-C00021923_TransactionReport.xls            inserted: 0, exists: 662
+2026/05/15 09:59:42 [OK]    27-C00021923_TransactionReport.xls            inserted: 0, exists: 2588
+2026/05/15 09:59:44 [OK]    28-C00021923_TransactionReport.xls            inserted: 0, exists: 2768
+2026/05/15 09:59:44 [OK]    29-C00021923_TransactionReport.xls            inserted: 0, exists: 89
+2026/05/15 09:59:47 [OK]    30-C00021923_TransactionReport.xls            inserted: 0, exists: 3044
+2026/05/15 09:59:47 ========================================
+2026/05/15 09:59:47 SUMMARY  files: 30 | inserted: 0 | exists: 53132
+2026/05/15 09:59:47 ========================================
+2026/05/15 10:00:28 ========================================
+2026/05/15 10:00:28 Seeding mpay_transactions from: data/MPAY APRIL 2026
+2026/05/15 10:00:28 Found 30 file(s)
+2026/05/15 10:00:29 [OK]    1-C00021923_TransactionReport.xls             inserted: 92, exists: 0
+2026/05/15 10:00:30 [OK]    2-C00021923_TransactionReport.xls             inserted: 2619, exists: 0
+2026/05/15 10:00:32 [OK]    3-C00021923_TransactionReport.xls             inserted: 2001, exists: 1
+2026/05/15 10:00:33 [OK]    4-C00021923_TransactionReport.xls             inserted: 1654, exists: 3
+2026/05/15 10:00:33 [OK]    5-C00021923_TransactionReport.xls             inserted: 600, exists: 3
+2026/05/15 10:00:34 [OK]    6-C00021923_TransactionReport.xls             inserted: 89, exists: 0
+2026/05/15 10:00:36 [OK]    7-C00021923_TransactionReport.xls             inserted: 2484, exists: 6
+2026/05/15 10:00:38 [OK]    8-C00021923_TransactionReport.xls             inserted: 3018, exists: 12
+2026/05/15 10:00:40 [OK]    9-C00021923_TransactionReport.xls             inserted: 3031, exists: 16
+2026/05/15 10:00:40 [OK]    10-C00021923_TransactionReport.xls            inserted: 85, exists: 0
+2026/05/15 10:00:41 [OK]    11-C00021923_TransactionReport.xls            inserted: 1806, exists: 5
+2026/05/15 10:00:42 [OK]    12-C00021923_TransactionReport.xls            inserted: 487, exists: 1
+2026/05/15 10:00:43 [OK]    13-C00021923_TransactionReport.xls            inserted: 2411, exists: 15
+2026/05/15 10:00:45 [OK]    14-C00021923_TransactionReport.xls            inserted: 2231, exists: 17
+2026/05/15 10:00:47 [OK]    15-C00021923_TransactionReport.xls            inserted: 3139, exists: 25
+2026/05/15 10:00:49 [OK]    16-C00021923_TransactionReport.xls            inserted: 3495, exists: 28
+2026/05/15 10:00:50 [OK]    17-C00021923_TransactionReport.xls            inserted: 89, exists: 0
+2026/05/15 10:00:51 [OK]    18-C00021923_TransactionReport.xls            inserted: 93, exists: 0
+2026/05/15 10:00:51 [OK]    19-C00021923_TransactionReport.xls            inserted: 763, exists: 0
+2026/05/15 10:00:53 [OK]    20-C00021923_TransactionReport.xls            inserted: 2689, exists: 27
+2026/05/15 10:00:55 [OK]    21-C00021923_TransactionReport.xls            inserted: 2393, exists: 30
+2026/05/15 10:00:57 [OK]    22-C00021923_TransactionReport.xls            inserted: 2538, exists: 38
+2026/05/15 10:00:58 [OK]    23-C00021923_TransactionReport.xls            inserted: 2246, exists: 36
+2026/05/15 10:00:59 [OK]    24-C00021923_TransactionReport.xls            inserted: 1607, exists: 26
+2026/05/15 10:01:01 [OK]    25-C00021923_TransactionReport.xls            inserted: 2018, exists: 14
+2026/05/15 10:01:01 [OK]    26-C00021923_TransactionReport.xls            inserted: 657, exists: 5
+2026/05/15 10:01:03 [OK]    27-C00021923_TransactionReport.xls            inserted: 2537, exists: 51
+2026/05/15 10:01:05 [OK]    28-C00021923_TransactionReport.xls            inserted: 2719, exists: 49
+2026/05/15 10:01:06 [OK]    29-C00021923_TransactionReport.xls            inserted: 89, exists: 0
+2026/05/15 10:01:08 [OK]    30-C00021923_TransactionReport.xls            inserted: 2998, exists: 46
+2026/05/15 10:01:08 ========================================
+2026/05/15 10:01:08 SUMMARY  files: 30 | inserted: 52678 | exists: 454
+2026/05/15 10:01:08 ========================================

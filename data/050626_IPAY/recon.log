@@ -1,0 +1,16 @@
+=== RECON 050626_IPAY ===
+Waktu          : 2026-06-17 02:30:09
+openitem.csv   : 2928 baris
+ipay.csv       : 2931 baris
+
+MATCHED                 : 2928  |  amount 78240.00
+UNMATCHED di ipay       : 3  |  amount 120.00  (ada di ipay, tidak ada di openitem)
+UNMATCHED di openitem   : 0  |  amount 0.00  (ada di openitem, tidak ada di ipay)
+
+--- UNMATCHED di ipay (transid | merchant_ref | date | amount) ---
+T137854411626 | ORP2667236 | 5-6-2026 11:26:59 AM | 10.00
+T137854756326 | ORP2667243 | 5-6-2026 11:27:45 AM | 100.00
+T137944103526 | ORP2668872 | 5-6-2026 02:48:15 PM | 10.00
+
+--- UNMATCHED di openitem (transid | date | amount) ---
+(tidak ada)
